@@ -33,6 +33,13 @@ The analysis utilizes standard relational database queries to extract precise da
 
 ---
 
+## 🚀 How to Replicate and Run This Project
+To execute this project locally and verify the results:
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/amiinabdalla/DecodeLabs-SQL-Data-Analysis.git](https://github.com/amiinabdalla/DecodeLabs-SQL-Data-Analysis.git)
+---
+
 Setup the Database:
 Import your raw spreadsheet flat-file (Dataset for data Analytics (2)) into your MS SQL Server instance[cite: 2].
 
@@ -45,9 +52,3 @@ Name: Mohamed Abdullahi Yuusuf
 Batch: 2026
 
 Role: Data Analyst Intern at DecodeLabs[cite: 1]
-
-## 🚀 How to Replicate and Run This Project
-To execute this project locally and verify the results:
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/amiinabdalla/DecodeLabs-SQL-Data-Analysis.git](https://github.com/amiinabdalla/DecodeLabs-SQL-Data-Analysis.git)
