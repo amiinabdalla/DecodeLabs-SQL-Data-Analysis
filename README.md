@@ -33,6 +33,19 @@ The analysis utilizes standard relational database queries to extract precise da
 
 ---
 
+Setup the Database:
+Import your raw spreadsheet flat-file (Dataset for data Analytics (2)) into your MS SQL Server instance[cite: 2].
+
+Run the Script:
+Open Microsoft SQL Server Management Studio (SSMS), open the queries.sql file from this repository, and execute it sequentially to generate all reports[cite: 2].
+
+👨‍💻 Intern Details
+Name: Mohamed Abdullahi Yuusuf
+
+Batch: 2026
+
+Role: Data Analyst Intern at DecodeLabs[cite: 1]
+
 ## 🚀 How to Replicate and Run This Project
 To execute this project locally and verify the results:
 1. **Clone the repository:**
